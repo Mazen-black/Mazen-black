@@ -82,6 +82,8 @@ Every report comes from an authorized training lab and follows the same flow: re
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
+![Burp Suite](https://img.shields.io/badge/Burp%20Suite-Web%20Proxy-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
+
 **Workflow:** reconnaissance and enumeration · web vulnerability validation · evidence collection · remediation write-ups
 
 ## 🎓 Learning & Training
