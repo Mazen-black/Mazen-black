@@ -91,6 +91,7 @@ Every report comes from an authorized training lab and follows the same flow: re
 - **TryHackMe — Pre Security Learning Path:** completed November 2026 ([certificate](https://tryhackme.com/certificate/THM-3IITNRGMYL))
 - **Hack The Box — Starting Point:** beginner machines completed
 - **Hack The Box — Unified (Log4Shell):** full write-up published
+- **OpenAI Academy — AI Foundations:** learning path completed and assessment passed, badge issued December 2026 ([badge](https://oaiacademy.credential.net/cb11579e-e08c-4a89-876c-b2258bd7ae43))
 - **Hunters404 — GRC Fundamentals (Governance, Risk, Compliance):** completed December 2026
 - **PEN Diploma:** INSTANT Software Solutions, one-month program, completed November 2026
 
