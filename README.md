@@ -26,7 +26,7 @@ Also public: **[THM-Recruit-Writeup](https://github.com/Mazen-black/THM-Recruit-
 - TryHackMe: Pre Security path completed, November 2026 ([certificate](https://tryhackme.com/certificate/THM-3IITNRGMYL))
 - Hack The Box: Starting Point machines completed
 - PEN Diploma, INSTANT Software Solutions, completed November 2026
-- Also completed in December 2026: Hunters404 GRC Fundamentals and OpenAI Academy AI Foundations
+- Also completed in December 2026: Hunters404 GRC Fundamentals and OpenAI Academy AI Foundations ([badge](https://oaiacademy.credential.net/cb11579e-e08c-4a89-876c-b2258bd7ae43))
 
 ## Elsewhere
 
