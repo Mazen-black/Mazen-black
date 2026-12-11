@@ -1,6 +1,6 @@
 # Mazen Taha
 
-I'm a 20-year-old cybersecurity student in Kafr El-Sheikh, Egypt, studying Artificial Intelligence at Kafr El-Sheikh University (BSc, 2027). I'm working toward SOC analyst and web application security roles, and I'm looking for an internship where I can do that work for real.
+I'm a 20-year-old cybersecurity student in Kafr El-Sheikh, Egypt, studying Artificial Intelligence at Kafr El-Sheikh University (BSc, 2027). I'm working toward SOC analyst and web application security roles, and I'm looking for an internship or a junior role where I can do that work for real.
 
 I learn by doing the work and then writing it down: reconnaissance, validated findings, impact, and the fix. Everything in my repos comes from environments I had permission to test (TryHackMe, Hack The Box, my own lab VM) or from tools I wrote and tested myself.
 
