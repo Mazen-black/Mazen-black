@@ -2,7 +2,9 @@
 
 Artificial Intelligence student at Kafr El-Sheikh University (BSc, expected 2027), building practical skills in **web application security, penetration testing, and security research**.
 
-I learn by testing, validating evidence, understanding impact, and documenting remediation. My write-ups are based on authorized training labs, controlled environments, and projects I build myself.
+I learn by testing, validating evidence, understanding impact, and documenting remediation.
+
+**All security research, testing, and write-ups are limited to authorized environments, systems I own, or engagements with explicit permission.**
 
 ## Current focus
 
