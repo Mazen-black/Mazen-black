@@ -41,7 +41,6 @@ A Python network reconnaissance and vulnerability-assessment toolkit featuring:
 - **Hunters404:** GRC Fundamentals, completed December 2026.
 - **OpenAI Academy:** AI Foundations, completed December 2026 ([credential](https://oaiacademy.credential.net/cb11579e-e08c-4a89-876c-b2258bd7ae43)).
 
-Lab write-ups for active rooms and machines are kept private in line with the platforms' rules.
 
 ## Technical writing
 
