@@ -35,6 +35,7 @@ A Python network reconnaissance and vulnerability-assessment toolkit featuring:
 
 | Repository | What it shows |
 | --- | --- |
+| [HTB Unified Write-up](https://github.com/Mazen-black/CTF-Quick-Wins/blob/main/writeups/htb-unified.md) | Log4Shell (CVE-2021-44228) chain from tcpdump callback to root, with remediation. |
 | [Guided Web Pentesting Write-ups](https://github.com/Mazen-black/Guided-Pentest-Web-Writeup) | Documented methodology, findings, impact, and remediation. |
 | [TryHackMe Recruit Write-up](https://github.com/Mazen-black/THM-Recruit-Writeup) | A practical walkthrough with technical analysis. |
 | [CTF Quick Wins](https://github.com/Mazen-black/CTF-Quick-Wins) | Concise notes and selected challenge write-ups. |
@@ -45,7 +46,6 @@ A Python network reconnaissance and vulnerability-assessment toolkit featuring:
 - **Hack The Box Academy:** Web Penetration Testing studies in progress; Starting Point machines completed.
 - **PEN Diploma:** INSTANT Software Solutions, completed November 2026.
 - **Hunters404:** GRC Fundamentals, completed December 2026.
-- **OpenAI Academy:** AI Foundations, completed December 2026 ([credential](https://oaiacademy.credential.net/cb11579e-e08c-4a89-876c-b2258bd7ae43)).
 
 ## Technical writing
 
