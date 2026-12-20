@@ -46,6 +46,7 @@ A Python network reconnaissance and vulnerability-assessment toolkit featuring:
 - **Hack The Box Academy:** Web Penetration Testing studies in progress; Starting Point machines completed.
 - **PEN Diploma:** INSTANT Software Solutions, completed November 2026.
 - **Hunters404:** GRC Fundamentals, completed December 2026.
+- **BugzZone Security:** Linux Privilege Escalation From Zero To Hero, completed December 2026 ([verify credential](https://bugzzone-sec.dtuplatform.tech/verify/?id=BZ-2026-ZR4C-GXD4)).
 
 ## Technical writing
 
