@@ -8,6 +8,10 @@ Artificial Intelligence student at Kafr El-Sheikh University (BSc, expected 2027
 
 > All security research, testing, and write-ups are limited to authorized environments, systems I own, or engagements with explicit permission.
 
+**Kafr El-Sheikh, Egypt · [mazen1taha2@gmail.com](mailto:mazen1taha2@gmail.com) · [CV (PDF)](https://github.com/Mazen-black/Mazen-black/blob/main/cv/Mazen_Taha_CV.pdf)**
+
+Open to cybersecurity internships and junior roles for 2027.
+
 ---
 
 ## Current focus
