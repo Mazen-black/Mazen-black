@@ -55,6 +55,9 @@ A Python network reconnaissance and vulnerability-assessment toolkit featuring:
 ## Certifications
 
 - **BugzZone Security:** Linux Privilege Escalation From Zero To Hero For Beginners Exam, passed 19 December 2026. Credential `BZ-2026-ZR4C-GXD4` ([verify credential](https://bugzzone-sec.dtuplatform.tech/verify/?id=BZ-2026-ZR4C-GXD4)).
+
+<img src="certs/bugzzone-linux-privesc.png" alt="BugzZone Security Linux Privilege Escalation certificate" width="760">
+
 - **TryHackMe:** Cyber Security 101 Learning Path, completed 23 December 2026, 45 hours 23 minutes. Credential `THM-69JBZLQONO` ([verify credential](https://tryhackme.com/certificate/THM-69JBZLQONO)).
 
 <img src="certs/tryhackme-cyber-security-101.png" alt="TryHackMe Cyber Security 101 certificate" width="760">
